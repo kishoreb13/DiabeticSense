@@ -1,445 +1,1187 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DiabetesAI - AI Health Monitoring</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#071b2b">
+    <meta name="description" content="DiabeticSense is an AI-powered multimodal health monitoring platform for glucose forecasting, lifestyle analytics and early-warning health insights.">
+
+    <title>DiabeticSense | Intelligent Health Monitoring</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.js"></script>
+
     <style>
         :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --secondary: #0891b2;
-            --accent: #9333ea;
-            --success: #10b981;
-            --bg: #f8fafc;
-            --bg-nav: rgba(255, 255, 255, 0.9);
-            --text-dark: #0f172a;
-            --text-muted: #64748b;
-            --border: #e2e8f0;
+            --navy: #071b2b;
+            --navy-light: #102b3d;
+            --teal: #16b8a6;
+            --teal-dark: #0b9487;
+            --mint: #dff8f2;
+            --background: #f6faf9;
+            --white: #ffffff;
+            --text: #102a3a;
+            --muted: #657987;
+            --border: #e4eeec;
+            --shadow: 0 20px 60px rgba(7, 27, 43, 0.08);
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
 
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg);
-            color: var(--text-dark);
-            line-height: 1.6;
+            font-family: 'DM Sans', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
             overflow-x: hidden;
         }
 
-        /* Nav */
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1160px, 90%);
+            margin: auto;
+        }
+
+        /* Navigation */
+
         header {
             position: fixed;
-            top: 0; left: 0; right: 0;
-            background: var(--bg-nav);
-            backdrop-filter: blur(10px);
-            padding: 16px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            top: 0;
+            width: 100%;
             z-index: 1000;
-            border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+            background: rgba(255,255,255,0.93);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
 
         .logo {
-            font-size: 24px; font-weight: 700; color: var(--text-dark);
-            display: flex; align-items: center; gap: 8px; text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.8px;
         }
 
-        .nav-links { display: flex; gap: 24px; align-items: center; }
-        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 15px; transition: color 0.2s; }
-        .nav-links a:hover { color: var(--primary); }
-        .btn {
-            background: var(--primary); color: #fff; padding: 12px 24px;
-            border-radius: 8px; font-weight: 600; text-decoration: none;
-            display: inline-block; transition: transform 0.2s, box-shadow 0.2s;
+        .logo-mark {
+            width: 39px;
+            height: 39px;
+            border-radius: 12px;
+            background: var(--navy);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
         }
-        .btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(37,99,235,0.2); }
-        .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
-        .btn-outline:hover { background: rgba(37,99,235,0.05); }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 600;
+            transition: color .2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--teal-dark);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 23px;
+            border-radius: 9px;
+            background: var(--teal);
+            color: var(--navy);
+            font-weight: 700;
+            font-size: 14px;
+            transition: all .25s ease;
+            border: 1px solid transparent;
+        }
+
+        .btn:hover {
+            background: #29cbb6;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(22,184,166,.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border-color: var(--border);
+            color: var(--text);
+        }
+
+        .btn-outline:hover {
+            background: var(--mint);
+            border-color: var(--teal);
+            box-shadow: none;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--navy);
+            cursor: pointer;
+        }
 
         /* Hero */
+
         .hero {
+            min-height: 760px;
+            padding: 150px 0 90px;
             position: relative;
-            min-height: 100vh;
-            display: flex; align-items: center;
-            padding: 120px 5% 60px;
             overflow: hidden;
-        }
-        
-        .hero-bg {
-            position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-            background: 
-                radial-gradient(circle at 15% 50%, rgba(37,99,235,0.08) 0%, transparent 50%),
-                radial-gradient(circle at 85% 30%, rgba(147,51,234,0.08) 0%, transparent 50%),
-                radial-gradient(circle at 50% 80%, rgba(8,145,178,0.05) 0%, transparent 50%);
-            z-index: -1;
+            background:
+                radial-gradient(circle at 85% 30%, rgba(22,184,166,.13), transparent 32%),
+                radial-gradient(circle at 5% 80%, rgba(22,184,166,.08), transparent 30%),
+                #f6faf9;
         }
 
-        .hero-grid { background-image: radial-gradient(var(--border) 1px, transparent 1px); background-size: 40px 40px; position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.5; z-index: -2; }
-
-        .hero-container {
-            display: grid; grid-template-columns: 1fr 1fr;
-            gap: 40px; max-width: 1280px; margin: 0 auto; width: 100%;
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.02fr .98fr;
+            align-items: center;
+            gap: 65px;
         }
 
-        .hero-content { display: flex; flex-direction: column; justify-content: center; }
-        
-        .badge {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: rgba(37,99,235,0.1); color: var(--primary);
-            padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.5px;
-            margin-bottom: 24px; width: fit-content;
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 13px;
+            border-radius: 30px;
+            background: var(--mint);
+            color: var(--teal-dark);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.1px;
+            margin-bottom: 25px;
         }
 
-        .hero-content h1 { font-size: 56px; font-weight: 800; line-height: 1.1; margin-bottom: 24px; letter-spacing: -1px; }
-        .hero-content h1 span { background: linear-gradient(135deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero-content p { font-size: 18px; color: var(--text-muted); margin-bottom: 32px; max-width: 540px; line-height: 1.7; }
-        
-        .hero-btns { display: flex; gap: 16px; }
-
-        .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
-        .hero-visual img { max-width: 100%; height: auto; border-radius: 20px; animation: float 6s ease-in-out infinite; mix-blend-mode: multiply; }
-        
-        /* Floating Data Cards */
-        .float-card {
-            position: absolute; background: rgba(255,255,255,0.9); backdrop-filter: blur(8px);
-            padding: 12px 20px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            border: 1px solid rgba(255,255,255,0.5); font-size: 14px; font-weight: 600;
-            display: flex; flex-direction: column; gap: 4px; z-index: 2;
+        .eyebrow span {
+            height: 7px;
+            width: 7px;
+            border-radius: 50%;
+            background: var(--teal);
         }
-        .float-card span { font-size: 11px; color: var(--text-muted); text-transform: uppercase; font-weight: 500; }
-        .fc-1 { top: 15%; right: 10%; animation: float 5s ease-in-out infinite 1s; }
-        .fc-2 { bottom: 25%; left: 5%; animation: float 7s ease-in-out infinite 2s; }
-        .fc-3 { bottom: 15%; right: 5%; animation: float 6s ease-in-out infinite 0.5s; }
 
-        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
 
-        /* Trust Strip */
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 66px);
+            line-height: 1.13;
+            letter-spacing: -2.8px;
+            color: var(--navy);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            color: var(--teal-dark);
+        }
+
+        .hero-description {
+            max-width: 540px;
+            font-size: 17px;
+            color: var(--muted);
+            line-height: 1.9;
+            margin-bottom: 33px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+        }
+
+        .hero-note {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 27px;
+        }
+
+        .hero-note i {
+            color: var(--teal-dark);
+        }
+
+        /* Hero visual */
+
+        .visual-wrap {
+            position: relative;
+            padding: 15px;
+        }
+
+        .visual-card {
+            background: var(--white);
+            padding: 15px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            box-shadow: var(--shadow);
+            position: relative;
+            z-index: 1;
+        }
+
+        .visual-card img {
+            width: 100%;
+            display: block;
+            border-radius: 14px;
+        }
+
+        .floating-card {
+            position: absolute;
+            z-index: 2;
+            background: white;
+            border: 1px solid var(--border);
+            padding: 15px 19px;
+            border-radius: 13px;
+            box-shadow: var(--shadow);
+        }
+
+        .floating-card.top {
+            top: -15px;
+            right: -18px;
+        }
+
+        .floating-card.bottom {
+            bottom: -15px;
+            left: -18px;
+        }
+
+        .floating-label {
+            font-size: 10px;
+            color: var(--muted);
+            font-weight: 800;
+            letter-spacing: .7px;
+            text-transform: uppercase;
+        }
+
+        .floating-value {
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: 19px;
+            font-weight: 800;
+            margin-top: 3px;
+        }
+
+        /* Trust strip */
+
         .trust-strip {
-            display: flex; justify-content: center; gap: 40px; padding: 40px 5%;
-            background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
-            flex-wrap: wrap; color: var(--text-muted); font-weight: 500; font-size: 15px;
+            background: white;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 25px 0;
         }
-        .trust-item { display: flex; align-items: center; gap: 8px; }
 
-        /* General Section */
-        .section { padding: 100px 5%; max-width: 1280px; margin: 0 auto; }
-        .section-center { text-align: center; max-width: 800px; margin: 0 auto 60px; }
-        .section h2 { font-size: 40px; font-weight: 700; margin-bottom: 20px; letter-spacing: -0.5px; }
-        .section p.sub { font-size: 18px; color: var(--text-muted); line-height: 1.6; }
+        .trust-items {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
 
-        /* How it Works */
-        .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
-        .timeline-step { background: #fff; padding: 32px 24px; border-radius: 16px; border: 1px solid var(--border); position: relative; z-index: 2; }
-        .step-num { font-size: 48px; font-weight: 800; color: rgba(37,99,235,0.1); margin-bottom: 12px; line-height: 1; }
-        .timeline-step h3 { font-size: 18px; margin-bottom: 8px; }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted);
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .trust-item i {
+            color: var(--teal-dark);
+            width: 18px;
+        }
+
+        /* General sections */
+
+        .section {
+            padding: 105px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 55px;
+        }
+
+        .section-label {
+            color: var(--teal-dark);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 11px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: clamp(30px, 4vw, 43px);
+            letter-spacing: -1.5px;
+            line-height: 1.25;
+            margin-bottom: 17px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        /* Introduction */
+
+        .intro-section {
+            background: white;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .intro-image img {
+            width: 100%;
+            border-radius: 20px;
+            display: block;
+        }
+
+        .intro-content h2 {
+            font-size: 39px;
+            line-height: 1.25;
+            letter-spacing: -1.5px;
+            margin-bottom: 22px;
+        }
+
+        .intro-content p {
+            color: var(--muted);
+            margin-bottom: 17px;
+            font-size: 15px;
+        }
+
+        .intro-point {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 19px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .intro-point i {
+            color: var(--teal-dark);
+            width: 19px;
+        }
 
         /* Features */
-        .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-        .feature-card { background: #fff; padding: 40px 32px; border-radius: 20px; border: 1px solid var(--border); transition: transform 0.3s; position: relative; overflow: hidden; }
-        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.04); }
-        .f-icon { width: 48px; height: 48px; border-radius: 12px; background: rgba(37,99,235,0.1); color: var(--primary); display: flex; align-items: center; justify-content: center; margin-bottom: 24px; }
-        .feature-card h3 { font-size: 20px; margin-bottom: 12px; }
-        .feature-card p { color: var(--text-muted); font-size: 15px; }
-        
-        .ai-badge {
-            position: absolute; top: 20px; right: 20px; background: rgba(147,51,234,0.1); color: var(--accent);
-            font-size: 10px; font-weight: 700; padding: 4px 8px; border-radius: 12px; letter-spacing: 0.5px;
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
         }
 
-        /* Visual Showcase */
-        .showcase { background: linear-gradient(to bottom, #fff, #f8fafc); padding: 100px 5%; border-top: 1px solid var(--border); }
-        .showcase-container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; max-width: 1280px; margin: 0 auto; align-items: center; }
-        .showcase-img img { width: 100%; border-radius: 24px; mix-blend-mode: multiply; }
-        
-        /* Concept Flow */
-        .concept-flow { display: flex; align-items: center; justify-content: space-between; margin-top: 40px; background: #fff; padding: 40px; border-radius: 20px; border: 1px solid var(--border); overflow-x: auto;}
-        .cf-node { text-align: center; }
-        .cf-icon { width: 64px; height: 64px; border-radius: 16px; background: var(--bg); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: var(--text-muted); }
-        .cf-node h4 { font-size: 14px; font-weight: 600; }
-        .cf-arrow { color: var(--border); }
-        
-        .cf-ai .cf-icon { background: rgba(147,51,234,0.05); border-color: rgba(147,51,234,0.2); color: var(--accent); }
-        .cf-ai h4 { color: var(--accent); }
+        .feature-card {
+            background: white;
+            padding: 31px;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            transition: all .3s ease;
+        }
 
-        /* Disclaimer */
-        .disclaimer { max-width: 800px; margin: 60px auto 0; background: #fffbeb; padding: 24px; border-radius: 12px; border: 1px solid #fde68a; display: flex; gap: 16px; font-size: 14px; color: #92400e; }
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+            border-color: rgba(22,184,166,.4);
+        }
+
+        .feature-icon {
+            width: 49px;
+            height: 49px;
+            background: var(--mint);
+            color: var(--teal-dark);
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            margin-bottom: 23px;
+        }
+
+        .feature-card h3 {
+            color: var(--navy);
+            font-size: 18px;
+            margin-bottom: 11px;
+        }
+
+        .feature-card p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* Workflow */
+
+        .workflow-section {
+            background: var(--navy);
+            color: white;
+        }
+
+        .workflow-section .section-heading h2 {
+            color: white;
+        }
+
+        .workflow-section .section-heading p {
+            color: #a7bdc7;
+        }
+
+        .workflow-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .workflow-card {
+            padding: 28px 23px;
+            border: 1px solid rgba(255,255,255,.12);
+            background: rgba(255,255,255,.045);
+            border-radius: 14px;
+        }
+
+        .workflow-number {
+            font-size: 35px;
+            color: var(--teal);
+            font-weight: 800;
+            font-family: 'Manrope', sans-serif;
+            margin-bottom: 18px;
+        }
+
+        .workflow-card h3 {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .workflow-card p {
+            color: #a7bdc7;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* Research technology */
+
+        .research-panel {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 38px;
+            box-shadow: var(--shadow);
+        }
+
+        .research-flow {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            align-items: center;
+        }
+
+        .research-node {
+            text-align: center;
+            padding: 20px 10px;
+            border-radius: 13px;
+            background: var(--background);
+        }
+
+        .research-node i {
+            color: var(--teal-dark);
+            margin-bottom: 12px;
+        }
+
+        .research-node h4 {
+            font-size: 12px;
+            color: var(--navy);
+        }
+
+        .research-node p {
+            font-size: 10px;
+            color: var(--muted);
+            margin-top: 5px;
+        }
+
+        /* Safety notice */
+
+        .disclaimer {
+            margin-top: 45px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 23px;
+            border-radius: 13px;
+            background: #f0f7f6;
+            border: 1px solid #d9ece7;
+            color: #45646a;
+            font-size: 13px;
+        }
+
+        .disclaimer i {
+            color: var(--teal-dark);
+            flex-shrink: 0;
+        }
 
         /* CTA */
-        .cta-section { text-align: center; padding: 120px 5%; background: #0f172a; color: #fff; }
-        .cta-section h2 { font-size: 48px; margin-bottom: 24px; }
-        .cta-section p { font-size: 20px; color: #94a3b8; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        .cta-section {
+            background: var(--mint);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .cta-section h2 {
+            font-size: clamp(30px, 4vw, 43px);
+            color: var(--navy);
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            color: var(--muted);
+            font-size: 16px;
+            margin-bottom: 28px;
+        }
 
         /* Footer */
-        footer { padding: 80px 5% 40px; background: #0f172a; border-top: 1px solid rgba(255,255,255,0.1); color: #94a3b8; }
-        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; max-width: 1280px; margin: 0 auto 60px; }
-        .footer-brand h3 { color: #fff; font-size: 24px; margin-bottom: 16px; }
-        .footer-grid h4 { color: #fff; font-size: 16px; margin-bottom: 20px; }
-        .footer-links { list-style: none; }
-        .footer-links li { margin-bottom: 12px; }
-        .footer-links a { color: #94a3b8; text-decoration: none; transition: color 0.2s; }
-        .footer-links a:hover { color: #fff; }
-        .footer-bottom { text-align: center; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px; }
 
-        /* Reveal animations */
-        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
-        .reveal.visible { opacity: 1; transform: translateY(0); }
-
-        @media (max-width: 1024px) {
-            .hero-container, .showcase-container { grid-template-columns: 1fr; text-align: center; }
-            .hero-content { align-items: center; }
-            .hero-visual { order: -1; }
-            .features-grid { grid-template-columns: repeat(2, 1fr); }
-            .timeline { grid-template-columns: repeat(2, 1fr); }
+        footer {
+            background: #061522;
+            color: #a7bdc7;
+            padding: 65px 0 25px;
         }
-        @media (max-width: 768px) {
-            .hero-content h1 { font-size: 40px; }
-            .features-grid, .timeline, .footer-grid { grid-template-columns: 1fr; }
-            .trust-strip { flex-direction: column; text-align: center; }
-            .concept-flow { flex-direction: column; gap: 24px; }
-            .cf-arrow { transform: rotate(90deg); }
-            .nav-links { display: none; }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 45px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            margin-bottom: 18px;
+        }
+
+        .footer-brand p {
+            max-width: 340px;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .footer-column h4 {
+            color: white;
+            font-size: 14px;
+            margin-bottom: 17px;
+        }
+
+        .footer-column a {
+            display: block;
+            color: #a7bdc7;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .footer-column a:hover {
+            color: var(--teal);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,.12);
+            padding-top: 23px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        /* Animations */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+
+        @media(max-width: 900px) {
+            .hero-grid, .intro-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-actions, .hero-note {
+                justify-content: center;
+            }
+
+            .visual-wrap {
+                max-width: 620px;
+                margin: 25px auto 0;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .workflow-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-links {
+                gap: 17px;
+            }
+        }
+
+        @media(max-width: 650px) {
+            .navbar {
+                height: 68px;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 68px;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 25px;
+                border-bottom: 1px solid var(--border);
+                flex-direction: column;
+                align-items: stretch;
+                gap: 18px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-actions .btn-outline {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero {
+                padding-top: 125px;
+                min-height: auto;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.7px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .trust-items {
+                justify-content: center;
+            }
+
+            .features-grid, .workflow-grid, .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 75px 0;
+            }
+
+            .research-panel {
+                padding: 20px;
+            }
+
+            .research-flow {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-card {
+                padding: 10px;
+            }
+
+            .floating-card.top {
+                right: -5px;
+            }
+
+            .floating-card.bottom {
+                left: -5px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
         }
     </style>
 </head>
+
 <body>
 
-    <header>
+<header>
+    <div class="container navbar">
         <a href="/" class="logo">
-            <i data-feather="activity" style="color: var(--primary);"></i>
-            DiabetesAI
+            <span class="logo-mark"><i data-feather="activity"></i></span>
+            DiabeticSense
         </a>
-        <div class="nav-links">
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#workflow">How It Works</a>
             <a href="/login">Login</a>
-            <a href="/register" class="btn" style="padding: 10px 20px;">Get Started</a>
-        </div>
-    </header>
+        </nav>
 
-    <section class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-grid"></div>
-        <div class="hero-container">
-            <div class="hero-content reveal">
-                <div class="badge"><i data-feather="cpu" style="width:14px;"></i> AI-POWERED HEALTH MONITORING</div>
-                <h1>Understand Your Health.<br><span>Before the Risk.</span></h1>
-                <p>Monitor glucose, lifestyle, sleep, stress and wellness in one intelligent platform — and discover changing health patterns over time.</p>
-                <div class="hero-btns">
-                    <a href="/register" class="btn">Get Started</a>
-                    <a href="/login" class="btn btn-outline">Login</a>
-                </div>
-            </div>
-            <div class="hero-visual reveal">
-                <div class="float-card fc-1">
-                    <span>Glucose</span>
-                    <div style="color:var(--primary); font-size: 20px;">115 <span style="font-size:12px; color:var(--text-muted);">mg/dL</span></div>
-                    <div style="font-size:10px; color:var(--text-muted);">ILLUSTRATIVE UI</div>
-                </div>
-                <div class="float-card fc-2">
-                    <span>Sleep Quality</span>
-                    <div style="color:var(--accent); font-size: 20px;">7.2 <span style="font-size:12px; color:var(--text-muted);">hrs</span></div>
-                </div>
-                <div class="float-card fc-3">
-                    <span>Stress Level</span>
-                    <div style="color:var(--secondary); font-size: 20px;">4.0 <span style="font-size:12px; color:var(--text-muted);">/ 10</span></div>
-                </div>
-                <img src="{{ url_for('static', filename='images/hero_visual.jpg') }}" alt="AI Healthcare Visualization">
-            </div>
+        <div class="nav-actions">
+            <a href="/login" class="btn btn-outline">Sign In</a>
+            <a href="/register" class="btn">Get Started <i data-feather="arrow-up-right"></i></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i data-feather="menu"></i>
+            </button>
         </div>
-    </section>
-
-    <div class="trust-strip">
-        <div class="trust-item"><i data-feather="droplet"></i> Glucose Monitoring</div>
-        <div class="trust-item"><i data-feather="watch"></i> Lifestyle Tracking</div>
-        <div class="trust-item"><i data-feather="trending-up"></i> Risk Trends</div>
-        <div class="trust-item"><i data-feather="heart"></i> Mental Wellness</div>
-        <div class="trust-item"><i data-feather="cpu"></i> AI Forecasting</div>
     </div>
+</header>
 
-    <section class="section showcase">
-        <div class="showcase-container">
-            <div class="showcase-img reveal">
-                <img src="{{ url_for('static', filename='images/showcase_visual.jpg') }}" alt="Holistic Health Mapping" loading="lazy">
+<main>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+
+            <div class="hero-content reveal">
+                <div class="eyebrow"><span></span> INTELLIGENT MULTIMODAL HEALTH MONITORING</div>
+
+                <h1>
+                    A Smarter Perspective on
+                    <span>Your Health.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Understand your glucose patterns through intelligent forecasting,
+                    lifestyle analytics and mental-wellness monitoring —
+                    all within one integrated health platform.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="/register" class="btn">
+                        Explore the Platform <i data-feather="arrow-right"></i>
+                    </a>
+                    <a href="/login" class="btn btn-outline">Sign In</a>
+                </div>
+
+                <div class="hero-note">
+                    <i data-feather="shield"></i>
+                    Research-oriented monitoring. Not a substitute for medical care.
+                </div>
             </div>
-            <div class="reveal">
-                <h2>Your Health Is More Than One Number.</h2>
-                <p class="sub" style="margin-bottom: 24px;">DiabetesAI combines multiple health and lifestyle signals to help reveal patterns that a single glucose reading cannot show.</p>
-                <p class="sub">Explore how your sleep, stress, activity, exercise, and overall lifestyle move alongside your glucose history over time.</p>
+
+            <div class="visual-wrap reveal">
+                <div class="visual-card">
+                    <img src="{{ url_for('static', filename='images/hero_visual.jpg') }}"
+                         alt="DiabeticSense health analytics visualization">
+                </div>
+
+                <div class="floating-card top">
+                    <div class="floating-label">AI Technology</div>
+                    <div class="floating-value">GRU Forecasting</div>
+                </div>
+
+                <div class="floating-card bottom">
+                    <div class="floating-label">Monitoring Approach</div>
+                    <div class="floating-value">Multimodal Health</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Platform capabilities -->
+    <section class="trust-strip">
+        <div class="container trust-items">
+            <div class="trust-item"><i data-feather="activity"></i> Glucose Monitoring</div>
+            <div class="trust-item"><i data-feather="trending-up"></i> Time-Series Forecasting</div>
+            <div class="trust-item"><i data-feather="heart"></i> Mental Wellness</div>
+            <div class="trust-item"><i data-feather="layers"></i> Multimodal Analytics</div>
+            <div class="trust-item"><i data-feather="cpu"></i> Explainable AI</div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section intro-section" id="about">
+        <div class="container intro-grid">
+
+            <div class="intro-image reveal">
+                <img src="{{ url_for('static', filename='images/showcase_visual.jpg') }}"
+                     alt="Integrated health monitoring concept"
+                     loading="lazy">
+            </div>
+
+            <div class="intro-content reveal">
+                <div class="section-label">Beyond Individual Readings</div>
+
+                <h2>Health Is a Pattern, Not Just a Number.</h2>
+
+                <p>
+                    DiabeticSense is a research-oriented AI health-monitoring
+                    framework that brings together physiological, lifestyle
+                    and mental-wellness information.
+                </p>
+
+                <p>
+                    Its GRU-based temporal model analyzes historical health
+                    sequences to estimate future glucose behaviour and support
+                    the identification of potentially important changes.
+                </p>
+
+                <div class="intro-point">
+                    <i data-feather="check-circle"></i>
+                    Historical health-pattern analysis
+                </div>
+
+                <div class="intro-point">
+                    <i data-feather="check-circle"></i>
+                    Lifestyle and wellness context
+                </div>
+
+                <div class="intro-point">
+                    <i data-feather="check-circle"></i>
+                    Explainable predictive insights
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <div class="section-label">Platform Capabilities</div>
+                <h2>Intelligence Across Your Health Journey.</h2>
+                <p>
+                    A unified approach to monitoring glucose behaviour,
+                    lifestyle indicators and wellness patterns.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="activity"></i></div>
+                    <h3>Glucose Monitoring</h3>
+                    <p>Observe historical glucose measurements and identify
+                    changes across recorded time periods.</p>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="cpu"></i></div>
+                    <h3>GRU-Based Forecasting</h3>
+                    <p>Use recurrent deep learning to analyze chronological
+                    health sequences and estimate future glucose values.</p>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="trending-up"></i></div>
+                    <h3>Early-Warning Analysis</h3>
+                    <p>Identify increasing glucose trends and persistent
+                    elevated patterns for further monitoring.</p>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="heart"></i></div>
+                    <h3>Mental-Wellness Monitoring</h3>
+                    <p>Explore stress, mood and sleep observations through
+                    longitudinal wellness trends.</p>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="sliders"></i></div>
+                    <h3>What-If Analysis</h3>
+                    <p>Explore hypothetical lifestyle changes and examine
+                    how the predictive model responds to modified inputs.</p>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i data-feather="search"></i></div>
+                    <h3>Explainable AI</h3>
+                    <p>Present variables associated with model predictions
+                    to improve transparency and interpretability.</p>
+                </article>
+
             </div>
         </div>
     </section>
 
+    <!-- Workflow -->
+    <section class="section workflow-section" id="workflow">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <div class="section-label">System Workflow</div>
+                <h2>From Health Data to Meaningful Insights.</h2>
+                <p>
+                    A temporal analysis pipeline connecting historical
+                    health observations with predictive monitoring.
+                </p>
+            </div>
+
+            <div class="workflow-grid">
+
+                <div class="workflow-card reveal">
+                    <div class="workflow-number">01</div>
+                    <h3>Health Data Collection</h3>
+                    <p>Collect glucose, dietary, activity, sleep,
+                    stress, mood and selected clinical information.</p>
+                </div>
+
+                <div class="workflow-card reveal">
+                    <div class="workflow-number">02</div>
+                    <h3>Data Preparation</h3>
+                    <p>Clean, standardize and organize health
+                    observations into chronological sequences.</p>
+                </div>
+
+                <div class="workflow-card reveal">
+                    <div class="workflow-number">03</div>
+                    <h3>GRU-Based Analysis</h3>
+                    <p>Process historical sequences to learn temporal
+                    relationships and estimate future glucose values.</p>
+                </div>
+
+                <div class="workflow-card reveal">
+                    <div class="workflow-number">04</div>
+                    <h3>Monitoring Insights</h3>
+                    <p>Present forecasts, health trends, wellness
+                    patterns and explainable monitoring indicators.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Research technology -->
     <section class="section">
-        <div class="section-center reveal">
-            <h2>How It Works</h2>
-            <p class="sub">DiabetesAI is designed to help users understand glucose patterns holistically.</p>
-        </div>
-        <div class="timeline reveal">
-            <div class="timeline-step">
-                <div class="step-num">01</div>
-                <h3>Create Your Profile</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Build your baseline with demographics and historical health context.</p>
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <div class="section-label">Research Architecture</div>
+                <h2>Built Around Temporal Intelligence.</h2>
+                <p>
+                    DiabeticSense combines multimodal health information
+                    with recurrent neural-network-based forecasting.
+                </p>
             </div>
-            <div class="timeline-step">
-                <div class="step-num">02</div>
-                <h3>Track Your Health</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Log daily glucose alongside sleep, stress, and lifestyle metrics.</p>
+
+            <div class="research-panel reveal">
+                <div class="research-flow">
+
+                    <div class="research-node">
+                        <i data-feather="database"></i>
+                        <h4>Health Data</h4>
+                        <p>Multimodal inputs</p>
+                    </div>
+
+                    <div class="research-node">
+                        <i data-feather="filter"></i>
+                        <h4>Preprocessing</h4>
+                        <p>Cleaning and sequences</p>
+                    </div>
+
+                    <div class="research-node">
+                        <i data-feather="cpu"></i>
+                        <h4>GRU Model</h4>
+                        <p>Temporal learning</p>
+                    </div>
+
+                    <div class="research-node">
+                        <i data-feather="activity"></i>
+                        <h4>Prediction</h4>
+                        <p>Future glucose estimate</p>
+                    </div>
+
+                    <div class="research-node">
+                        <i data-feather="bar-chart-2"></i>
+                        <h4>Insights</h4>
+                        <p>Monitoring dashboard</p>
+                    </div>
+
+                </div>
             </div>
-            <div class="timeline-step">
-                <div class="step-num">03</div>
-                <h3>Analyze Patterns</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Use interactive multi-axis charts to find hidden correlations.</p>
+
+            <div class="disclaimer">
+                <i data-feather="shield"></i>
+                <div>
+                    <strong>Health and Safety Notice</strong><br>
+                    DiabeticSense is intended for research, educational
+                    and health-monitoring purposes. Model-generated
+                    predictions and monitoring indicators are not medical
+                    diagnoses, clinical thresholds or medical advice.
+                    Always consult qualified healthcare professionals
+                    for medical decisions.
+                </div>
             </div>
-            <div class="timeline-step">
-                <div class="step-num">04</div>
-                <h3>Early Insights</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Understand health trends and track wellness trajectories over time.</p>
-            </div>
+
         </div>
     </section>
 
-    <section class="section" style="background: #fff; border-top: 1px solid var(--border);">
-        <div class="section-center reveal">
-            <h2>Platform Features</h2>
-            <p class="sub">Everything you need to map your digital health journey.</p>
-        </div>
-        <div class="features-grid reveal">
-            <div class="feature-card">
-                <div class="f-icon"><i data-feather="activity"></i></div>
-                <h3>Glucose Monitoring</h3>
-                <p>Track glucose readings over time instead of relying on a single measurement.</p>
-            </div>
-            <div class="feature-card">
-                <div class="ai-badge">COMING WITH AI MODEL</div>
-                <div class="f-icon" style="background: rgba(147,51,234,0.1); color: var(--accent);"><i data-feather="cpu"></i></div>
-                <h3>AI Glucose Forecast</h3>
-                <p>Future glucose forecasting powered by a GRU deep-learning model using historical data.</p>
-            </div>
-            <div class="feature-card">
-                <div class="f-icon" style="background: rgba(8,145,178,0.1); color: var(--secondary);"><i data-feather="trending-up"></i></div>
-                <h3>Risk Trends</h3>
-                <p>Understand changing health indicators and overall wellness trajectory over time.</p>
-            </div>
-            <div class="feature-card">
-                <div class="f-icon" style="background: rgba(16,185,129,0.1); color: var(--success);"><i data-feather="smile"></i></div>
-                <h3>Mental Wellness</h3>
-                <p>Track sleep, stress, mood, and activity patterns to see how they impact physical health.</p>
-            </div>
-            <div class="feature-card">
-                <div class="f-icon" style="background: rgba(245,158,11,0.1); color: #d97706;"><i data-feather="sliders"></i></div>
-                <h3>What-If Simulation</h3>
-                <p>Explore how lifestyle changes may influence predicted glucose responses (Coming soon).</p>
-            </div>
-            <div class="feature-card">
-                <div class="f-icon"><i data-feather="pie-chart"></i></div>
-                <h3>Personalized Insights</h3>
-                <p>Turn your historical health information into understandable and actionable trends.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="section showcase">
-        <div class="section-center reveal">
-            <h2>From Tracking to Early Warning</h2>
-            <p class="sub">Our deep-learning models analyze massive contextual datasets to build personalized patterns.</p>
-        </div>
-        
-        <div class="concept-flow reveal">
-            <div class="cf-node">
-                <div class="cf-icon"><i data-feather="database"></i></div>
-                <h4>Historical Data</h4>
-            </div>
-            <i data-feather="arrow-right" class="cf-arrow"></i>
-            <div class="cf-node">
-                <div class="cf-icon"><i data-feather="search"></i></div>
-                <h4>Pattern Detection</h4>
-            </div>
-            <i data-feather="arrow-right" class="cf-arrow"></i>
-            <div class="cf-node cf-ai">
-                <div class="cf-icon"><i data-feather="cpu"></i></div>
-                <h4>Deep Learning</h4>
-            </div>
-            <i data-feather="arrow-right" class="cf-arrow"></i>
-            <div class="cf-node">
-                <div class="cf-icon"><i data-feather="bar-chart-2"></i></div>
-                <h4>Glucose Forecast</h4>
-            </div>
-            <i data-feather="arrow-right" class="cf-arrow"></i>
-            <div class="cf-node">
-                <div class="cf-icon" style="background: rgba(37,99,235,0.1); border-color: rgba(37,99,235,0.2); color: var(--primary);"><i data-feather="bell"></i></div>
-                <h4 style="color:var(--primary);">Early-Warning</h4>
-            </div>
-        </div>
-
-        <div class="disclaimer reveal">
-            <i data-feather="shield" style="flex-shrink: 0; margin-top: 2px;"></i>
-            <div>
-                <strong>Important Safety Notice:</strong> DiabetesAI is an educational and health-monitoring platform. AI-generated insights are intended for informational purposes only and are not medical advice, diagnosis, or a substitute for professional medical care.
-            </div>
-        </div>
-    </section>
-
+    <!-- CTA -->
     <section class="cta-section">
-        <div class="reveal">
-            <h2>Start Understanding Your Health</h2>
-            <p>Create your profile and begin building your personal health history today.</p>
-            <div style="display:flex; gap:16px; justify-content:center;">
-                <a href="/register" class="btn" style="background:#fff; color:#0f172a;">GET STARTED</a>
-                <a href="/login" class="btn btn-outline" style="border-color:rgba(255,255,255,0.3); color:#fff;">LOGIN</a>
-            </div>
+        <div class="container reveal">
+            <h2>Explore a More Connected View of Health.</h2>
+            <p>
+                Begin exploring glucose forecasting, health analytics
+                and integrated wellness monitoring.
+            </p>
+
+            <a href="/register" class="btn">
+                Get Started <i data-feather="arrow-right"></i>
+            </a>
         </div>
     </section>
 
-    <footer>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+
         <div class="footer-grid">
+
             <div class="footer-brand">
-                <h3><i data-feather="activity" style="display:inline-block; vertical-align:middle; margin-right:8px;"></i>DiabetesAI</h3>
-                <p>AI-Based Diabetes Complication Early-Warning System</p>
+                <a href="/" class="logo">
+                    <span class="logo-mark"><i data-feather="activity"></i></span>
+                    DiabeticSense
+                </a>
+
+                <p>
+                    A GRU-based multimodal framework for glucose
+                    forecasting, early-warning analysis and
+                    integrated health monitoring.
+                </p>
             </div>
-            <div>
-                <h4>Product</h4>
-                <ul class="footer-links">
-                    <li><a href="#">Glucose Monitor</a></li>
-                    <li><a href="#">AI Forecast</a></li>
-                    <li><a href="#">Risk Trends</a></li>
-                    <li><a href="#">Mental Wellness</a></li>
-                </ul>
+
+            <div class="footer-column">
+                <h4>Platform</h4>
+                <a href="#features">Features</a>
+                <a href="#workflow">How It Works</a>
+                <a href="#about">About</a>
             </div>
-            <div>
-                <h4>Navigation</h4>
-                <ul class="footer-links">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/login">Login</a></li>
-                    <li><a href="/register">Register</a></li>
-                </ul>
+
+            <div class="footer-column">
+                <h4>Account</h4>
+                <a href="/login">Sign In</a>
+                <a href="/register">Create Account</a>
+                <a href="/">Home</a>
             </div>
-            <div>
-                <h4>Support</h4>
-                <ul class="footer-links">
-                    <li><a href="#">Emergency Help</a></li>
-                    <li><a href="#">Health Profile</a></li>
-                    <li><a href="#">Disclaimer</a></li>
-                </ul>
-            </div>
+
         </div>
+
         <div class="footer-bottom">
-            &copy; 2026 DiabetesAI Research Project. All rights reserved.
+            © 2026 DiabeticSense Research Project. All rights reserved.
         </div>
-    </footer>
 
-    <script>
+    </div>
+</footer>
+
+<script>
+    // Initialize Feather icons
+    if (window.feather) {
         feather.replace();
+    }
 
-        // Scroll reveal animation
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px',
-            threshold: 0.1
-        };
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
 
+    menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.innerHTML = isOpen
+            ? '<i data-feather="x"></i>'
+            : '<i data-feather="menu"></i>';
+
+        if (window.feather) feather.replace();
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.innerHTML = '<i data-feather="menu"></i>';
+            if (window.feather) feather.replace();
+        });
+    });
+
+    // Scroll reveal animations
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -447,11 +1189,13 @@
                     observer.unobserve(entry.target);
                 }
             });
-        }, observerOptions);
+        }, { threshold: 0.12 });
 
-        document.querySelectorAll('.reveal').forEach(element => {
-            observer.observe(element);
-        });
-    </script>
+        revealElements.forEach(element => observer.observe(element));
+    } else {
+        revealElements.forEach(element => element.classList.add('visible'));
+    }
+</script>
+
 </body>
 </html>
