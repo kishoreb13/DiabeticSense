@@ -33,3 +33,7 @@ instance/
 
 # Temporary development files
 scratch/
+# Model artifacts - review before publishing
+ai/artifacts/*.keras
+ai/artifacts/*.h5
+ai/artifacts/*.pk
