@@ -1,84 +1,137 @@
-# DiabeticSense
-### A GRU-Based Multimodal Framework for Early-Warning Diabetes and Health Risk Monitoring
+# 🩺 DiabeticSense
 
-DiabeticSense is an academic research and development project exploring multimodal health monitoring and AI-based glucose forecasting. It combines longitudinal glucose measurements with lifestyle and health-related information to identify changing glucose patterns and provide early-warning insights.
+<p align="center">
+  <strong>AI-Powered Glucose Forecasting & Health Risk Monitoring</strong>
+  <br>
+  A GRU-Based Multimodal Framework for Early-Warning Diabetes and Health Risk Monitoring
+</p>
 
-The framework uses a Gated Recurrent Unit (GRU) network to learn temporal patterns from health records and forecast future glucose behaviour.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
 
-> **Research and medical disclaimer:** DiabeticSense is intended for academic research, educational use, and health monitoring. It is not a medical device and must not be used as a substitute for professional medical advice, diagnosis, or treatment.
+<p align="center">
+  <em>Transforming health data into meaningful predictive insights.</em>
+</p>
 
-## Overview
+---
 
-DiabeticSense explores how machine learning can support more comprehensive diabetes-related health monitoring by considering multiple aspects of an individual's health history.
+## 🔬 Project Overview
 
-The framework considers information such as:
+**DiabeticSense** is an academic research and development project exploring the application of artificial intelligence and machine learning to diabetes-related health monitoring.
 
-- Glucose measurements and historical trends
-- Food intake and physical activity
-- Sleep patterns and stress levels
-- Mood and mental-wellness indicators
-- Selected clinical parameters, when available
+The framework combines historical glucose measurements with lifestyle and health-related information to learn temporal patterns and forecast future glucose behaviour using a **Gated Recurrent Unit (GRU)** neural network.
 
-These inputs are processed into temporal sequences and used by a GRU-based model to learn patterns associated with future glucose behaviour.
+It aims to support health awareness through glucose trend analysis, early-warning pattern monitoring, explainable insights, and what-if intervention analysis.
 
-## Key Features
+## ⚡ Key Features
 
-- **Health Data Management:** Manage user health records and related information.
-- **Glucose Forecasting:** GRU-based forecasting of future glucose trends.
-- **Diabetes Risk Monitoring:** Analyse glucose patterns and selected health indicators.
-- **Lifestyle Analysis:** Consider food intake, physical activity, sleep, stress, and mood.
-- **Trend Analysis:** Identify changing and persistent glucose patterns.
-- **Mental Wellness Monitoring:** Incorporate stress and mood-related information.
-- **Explainable AI:** Provide insights into relationships between input features and model outputs.
-- **What-if Analysis:** Explore potential changes in predicted outcomes under different input scenarios.
-- **Dashboard:** Present health information and analytical insights through a web interface.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>📈 Glucose Forecasting</h3>
+      GRU-based temporal modelling to forecast future glucose behaviour.
+    </td>
+    <td width="50%">
+      <h3>🧠 Health Risk Monitoring</h3>
+      Analysis of glucose trends and persistent high-glucose patterns.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🥗 Lifestyle Analysis</h3>
+      Consideration of food intake, physical activity, sleep, stress, and mood.
+    </td>
+    <td width="50%">
+      <h3>🔍 Explainable AI</h3>
+      Insights into relationships between input features and model outputs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🧪 What-if Analysis</h3>
+      Exploration of potential changes in predicted outcomes under different input scenarios.
+    </td>
+    <td width="50%">
+      <h3>📊 Interactive Dashboard</h3>
+      Presentation of health information, trends, and analytical insights.
+    </td>
+  </tr>
+</table>
 
-## Technical Stack
+## 🏗️ System Architecture
 
-| Category | Technologies |
-|---|---|
-| Backend | Python, Flask |
-| Database | SQLite, Flask-SQLAlchemy |
-| Machine Learning | TensorFlow, Keras |
-| Data Processing | Pandas, NumPy, Scikit-learn |
-| Frontend | HTML, CSS, JavaScript |
-| Model Architecture | Gated Recurrent Unit (GRU) |
+The research framework follows a multimodal temporal-learning workflow:
 
-## AI Model and Research Approach
+```mermaid
+flowchart TD
+    A[Multimodal Health Data] --> B[Data Preprocessing]
+    B --> C[Normalization and Sequence Construction]
+    C --> D[GRU-Based Learning Model]
+    D --> E[Glucose Forecasting]
+    E --> F[Trend and Risk Pattern Analysis]
+    F --> G[Explainable Insights]
+    F --> H[What-if Analysis]
+    G --> I[Health Monitoring Dashboard]
+    H --> I
+```
 
-The central forecasting component uses a GRU-based recurrent neural network to learn temporal relationships in historical health records.
+### Data Dimensions
 
-The research workflow consists of:
+The framework considers multiple categories of health-related information:
 
-1. Multimodal health data collection.
-2. Data preprocessing and normalization.
-3. Temporal sequence construction.
-4. GRU-based glucose forecasting.
-5. Glucose trend and risk-pattern analysis.
-6. Presentation of monitoring insights through the dashboard.
+- **Glucose:** Historical glucose measurements and trends.
+- **Lifestyle:** Food intake, physical activity, and sleep.
+- **Mental Wellness:** Stress and mood-related information.
+- **Clinical Parameters:** Selected indicators such as BMI, blood pressure, HbA1c, and other available health measurements.
 
-The framework also explores explainability and what-if analysis to make model outputs easier to interpret.
+## 🧠 AI Model
 
-## Research Results
+The core forecasting component uses a **Gated Recurrent Unit (GRU)** network.
 
-The accompanying research paper reports the following glucose forecasting results:
+GRU is a recurrent neural network architecture designed to learn temporal dependencies in sequential data. In DiabeticSense, historical health records are transformed into sequences to model relationships between past health patterns and future glucose behaviour.
+
+The repository also includes a pre-trained model artifact and associated supporting files where available.
+
+## 📊 Research Performance
+
+The accompanying research manuscript reports the following forecasting results:
 
 | Forecast Horizon | MAE | RMSE |
 |---|---:|---:|
 | 30 minutes | 4.33 mg/dL | 5.46 mg/dL |
 | 60 minutes | 5.06 mg/dL | 6.36 mg/dL |
 
-The paper also reports improvements over a persistence baseline:
+### Comparison with Persistence Baseline
 
-- Approximately 20.6% lower MAE at 30 minutes.
-- Approximately 34.2% lower MAE at 60 minutes.
+- Approximately **20.6% lower MAE** at the 30-minute forecast horizon.
+- Approximately **34.2% lower MAE** at the 60-minute forecast horizon.
 
-These are results reported in the research manuscript; they should not be interpreted as evidence of clinical validation or guaranteed real-world performance.
+<sub>Note: These are experimental results reported in the research manuscript. They are not independent clinical validation results or guarantees of real-world predictive performance.</sub>
 
-## Repository Structure
+## 🛠️ Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Programming Language | Python |
+| Backend Framework | Flask |
+| Database | SQLite |
+| ORM | Flask-SQLAlchemy |
+| Deep Learning | TensorFlow, Keras |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Frontend | HTML, CSS, JavaScript |
+| Model Architecture | GRU |
+
+## 📁 Repository Structure
 
 ```text
 DiabeticSense/
+│
 ├── ai/
 │   ├── artifacts/
 │   ├── anomaly_engine.py
@@ -88,8 +141,11 @@ DiabeticSense/
 │   ├── nutrition_engine.py
 │   ├── preprocessor.py
 │   └── train.py
+│
+├── data/
 ├── static/
 ├── templates/
+│
 ├── app.py
 ├── requirements.txt
 ├── schema.json
@@ -98,9 +154,9 @@ DiabeticSense/
 └── README.md
 ```
 
-*Note: This is a representative overview of the main project components. Some local data, model-weight, database, and development files may be excluded from version control.*
+<sub>Illustrative overview of the main project components. Some local data, databases, model weights, and development files may be excluded from version control.</sub>
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -108,44 +164,77 @@ DiabeticSense/
 - pip
 - Git
 
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/kishoreb13/DiabeticSense.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
 cd DiabeticSense
 ```
 
-### Install Dependencies
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```powershell
+.venv\Scripts\activate
+```
+
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-The compatible Python version, model-artifact requirements, and application startup procedure should be followed according to the project's environment and configuration.
+### 5. Run the Application
 
-## Research Scope and Limitations
+Follow the project's existing environment configuration and application startup instructions.
 
-DiabeticSense is an experimental research framework. Its predictions and monitoring indicators are intended to support awareness and further investigation.
+## 🔬 Research Scope and Limitations
 
-- Predictions depend on the quality and availability of input data.
-- Explainable AI outputs indicate learned associations, not necessarily causal relationships.
-- Early-warning indicators are monitoring outputs, not clinical thresholds.
-- The reported experimental results do not establish clinical effectiveness.
+DiabeticSense is an experimental academic framework.
 
-## Research Manuscript
+- Forecasting performance depends on the quality and availability of input data.
+- Model explanations indicate learned associations and do not establish causation.
+- Early-warning indicators are intended for monitoring and are not clinical thresholds.
+- Experimental results do not establish clinical effectiveness or medical suitability.
 
-**Title:** DiabeticSense: A GRU-Based Multimodal Framework for Early-Warning Diabetes and Health Risk Monitoring
+## 📌 Future Scope
 
-The research manuscript describes the framework, methodology, experimental evaluation, and findings.
+Potential directions for further research and development include:
 
+- Evaluation on larger and more diverse datasets.
+- Improved multimodal feature integration.
+- Further investigation of explainability methods.
+- Evaluation of forecasting robustness across different prediction horizons.
+- Exploration of personalized health-monitoring approaches.
 
-**Institution:** Dayananda Sagar Academy of Technology and Management, Bengaluru, Karnataka, India.
+## 👨‍💻 Project Maintainer
 
-## Author Contact
+**Kishore B**
 
-**Kishore B**  
-Email: kishorebq1@gmail.com
+Dayananda Sagar Academy of Technology and Management
 
-## License
+📧 [kishorebq1@gmail.com](mailto:kishorebq1@gmail.com)
 
-This repository is distributed under a custom Proprietary Research and Development License. Refer to the [`LICENSE`](LICENSE) file for the applicable terms and permissions.
+## 📜 License
+
+This repository is distributed under a custom **Proprietary Research and Development License**.
+
+Please refer to the [`LICENSE`](LICENSE) file for the applicable terms and permissions.
+
+---
+
+<p align="center">
+  <strong>DiabeticSense</strong>
+  <br>
+  <em>AI-driven insights for smarter health monitoring.</em>
+</p>
