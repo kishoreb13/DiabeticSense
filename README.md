@@ -1,133 +1,245 @@
-# 🩺 DiabeticSense
+# 🩺 DIABETICSENSE
+### INTELLIGENCE BEHIND EVERY GLUCOSE TREND.
 
 <p align="center">
-  <strong>AI-Powered Glucose Forecasting & Health Risk Monitoring</strong>
-  <br>
-  A GRU-Based Multimodal Framework for Early-Warning Diabetes and Health Risk Monitoring
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=300&text=DiabeticSense&fontSize=68&fontColor=FFFFFF&fontAlignY=40&desc=AI-POWERED%20GLUCOSE%20FORECASTING%20%26%20HEALTH%20RISK%20MONITORING&descSize=15&descAlignY=58&descColor=9BEAFF&animation=fadeIn&color=0:050816,30:101A3B,65:24205B,100:063F56" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/◈_ARTIFICIAL_INTELLIGENCE-7C5CFF?style=for-the-badge&labelColor=080B18"/>
+  <img src="https://img.shields.io/badge/◈_HEALTH_ANALYTICS-00D9FF?style=for-the-badge&labelColor=080B18"/>
+  <img src="https://img.shields.io/badge/◈_GRU_RESEARCH-FF69B4?style=for-the-badge&labelColor=080B18"/>
 </p>
 
 <p align="center">
-  <em>Transforming health data into meaningful predictive insights.</em>
+  <b>Turning health signals into predictive intelligence.</b>
+  <br/>
+  A GRU-based multimodal framework for glucose forecasting, health risk monitoring and explainable insights.
+</p>
+
+<p align="center">
+  <a href="#-the-intelligence-core">INTELLIGENCE</a> &nbsp; ◈ &nbsp;
+  <a href="#-research-performance">RESEARCH</a> &nbsp; ◈ &nbsp;
+  <a href="#-technology-universe">TECHNOLOGY</a> &nbsp; ◈ &nbsp;
+  <a href="#-get-started">GET STARTED</a>
 </p>
 
 ---
 
-## 🔬 Project Overview
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:7C5CFF,50:00D9FF,100:FF69B4" width="100%"/>
+</p>
 
-**DiabeticSense** is an academic research and development project exploring the application of artificial intelligence and machine learning to diabetes-related health monitoring.
+## ◈ 01 — THE VISION
 
-The framework combines historical glucose measurements with lifestyle and health-related information to learn temporal patterns and forecast future glucose behaviour using a **Gated Recurrent Unit (GRU)** neural network.
+### Health data has a story. Let's understand it.
 
-It aims to support health awareness through glucose trend analysis, early-warning pattern monitoring, explainable insights, and what-if intervention analysis.
+**DiabeticSense** is an academic research and development project exploring how artificial intelligence can transform glucose measurements and lifestyle information into meaningful predictive insights.
 
-## ⚡ Key Features
+Rather than looking at individual glucose readings in isolation, the framework explores temporal patterns across historical health data using a **Gated Recurrent Unit (GRU)** neural network.
+
+The objective is to investigate how predictive modelling, health-risk pattern monitoring and explainable insights can contribute to a more informed approach to health awareness.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=125&text=FROM%20HEALTH%20DATA%20TO%20INTELLIGENCE&fontSize=23&fontColor=FFFFFF&color=0:11152B,50:25205C,100:073A50" width="100%"/>
+</p>
+
+---
+
+## ◈ 02 — THE INTELLIGENCE CORE
+
+### Six dimensions. One connected health experience.
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3>📈 Glucose Forecasting</h3>
-      GRU-based temporal modelling to forecast future glucose behaviour.
-    </td>
-    <td width="50%">
-      <h3>🧠 Health Risk Monitoring</h3>
-      Analysis of glucose trends and persistent high-glucose patterns.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🥗 Lifestyle Analysis</h3>
-      Consideration of food intake, physical activity, sleep, stress, and mood.
-    </td>
-    <td width="50%">
-      <h3>🔍 Explainable AI</h3>
-      Insights into relationships between input features and model outputs.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🧪 What-if Analysis</h3>
-      Exploration of potential changes in predicted outcomes under different input scenarios.
-    </td>
-    <td width="50%">
-      <h3>📊 Interactive Dashboard</h3>
-      Presentation of health information, trends, and analytical insights.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 GLUCOSE FORECASTING
+
+Predictive temporal modelling using GRU networks to explore future glucose behaviour from historical measurements.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 HEALTH RISK MONITORING
+
+Analysis of glucose trends and persistent high-glucose patterns to support health awareness.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🥗 LIFESTYLE INTELLIGENCE
+
+Consideration of food intake, physical activity, sleep, stress and mood-related information.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 EXPLAINABLE AI
+
+Insights into relationships between input features and model outputs, making predictive results easier to interpret.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 WHAT-IF EXPLORATION
+
+Explore potential changes in predicted outcomes under different input scenarios.
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 INTERACTIVE DASHBOARD
+
+A unified presentation of health information, glucose trends and analytical insights.
+
+</td>
+</tr>
 </table>
 
-## 🏗️ System Architecture
+---
 
-The research framework follows a multimodal temporal-learning workflow:
+## ◈ 03 — THE MULTIMODAL HEALTH UNIVERSE
 
-```mermaid
-flowchart TD
-    A[Multimodal Health Data] --> B[Data Preprocessing]
-    B --> C[Normalization and Sequence Construction]
-    C --> D[GRU-Based Learning Model]
-    D --> E[Glucose Forecasting]
-    E --> F[Trend and Risk Pattern Analysis]
-    F --> G[Explainable Insights]
-    F --> H[What-if Analysis]
-    G --> I[Health Monitoring Dashboard]
-    H --> I
-```
+### More than a glucose reading.
 
-### Data Dimensions
+DiabeticSense explores multiple dimensions of health-related information.
 
-The framework considers multiple categories of health-related information:
+<table>
+<tr>
+<td align="center" width="25%">
+<h1>🩸</h1>
+<b>GLUCOSE</b>
+<br/>
+<sub>Historical measurements and temporal trends</sub>
+</td>
+<td align="center" width="25%">
+<h1>🥗</h1>
+<b>LIFESTYLE</b>
+<br/>
+<sub>Nutrition, activity and sleep patterns</sub>
+</td>
+<td align="center" width="25%">
+<h1>🧘</h1>
+<b>WELLNESS</b>
+<br/>
+<sub>Stress and mood-related information</sub>
+</td>
+<td align="center" width="25%">
+<h1>🧬</h1>
+<b>CLINICAL</b>
+<br/>
+<sub>BMI, blood pressure, HbA1c and available health measurements</sub>
+</td>
+</tr>
+</table>
 
-- **Glucose:** Historical glucose measurements and trends.
-- **Lifestyle:** Food intake, physical activity, and sleep.
-- **Mental Wellness:** Stress and mood-related information.
-- **Clinical Parameters:** Selected indicators such as BMI, blood pressure, HbA1c, and other available health measurements.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:080B18,50:17234B,100:063D51&text=MULTIMODAL%20DATA%20%7C%20TEMPORAL%20LEARNING&fontSize=20&fontColor=8DEBFF" width="100%"/>
+</p>
 
-## 🧠 AI Model
+---
 
-The core forecasting component uses a **Gated Recurrent Unit (GRU)** network.
+## ◈ 04 — THE GRU ENGINE
 
-GRU is a recurrent neural network architecture designed to learn temporal dependencies in sequential data. In DiabeticSense, historical health records are transformed into sequences to model relationships between past health patterns and future glucose behaviour.
+### Learning from time. Predicting what comes next.
+
+At the heart of DiabeticSense is a **Gated Recurrent Unit (GRU)** neural network.
+
+GRU is a recurrent neural network architecture designed to learn temporal dependencies in sequential data.
+
+Within this research framework:
+
+- Historical health measurements are transformed into sequences.
+- Input data undergoes preprocessing and normalization.
+- The GRU model learns temporal patterns.
+- The trained model produces glucose forecasts.
+- Forecasts are used for further trend and risk-pattern analysis.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:121A37,50:33205E,100:06465C&text=GRU&fontSize=58&fontColor=FFFFFF&desc=GATED%20RECURRENT%20UNIT&descSize=13&descColor=8DEBFF&descAlignY=78" width="100%"/>
+</p>
 
 The repository also includes a pre-trained model artifact and associated supporting files where available.
 
-## 📊 Research Performance
+---
 
-The accompanying research manuscript reports the following forecasting results:
+## ◈ 05 — RESEARCH PERFORMANCE
 
-| Forecast Horizon | MAE | RMSE |
-|---|---:|---:|
-| 30 minutes | 4.33 mg/dL | 5.46 mg/dL |
-| 60 minutes | 5.06 mg/dL | 6.36 mg/dL |
+### Predictive results. Measurable experiments.
 
-### Comparison with Persistence Baseline
+The accompanying research manuscript reports the following experimental forecasting results:
 
-- Approximately **20.6% lower MAE** at the 30-minute forecast horizon.
-- Approximately **34.2% lower MAE** at the 60-minute forecast horizon.
+<table>
+<tr>
+<th align="center">FORECAST HORIZON</th>
+<th align="center">MAE</th>
+<th align="center">RMSE</th>
+</tr>
+<tr>
+<td align="center"><b>30 MINUTES</b></td>
+<td align="center"><b>4.33 mg/dL</b></td>
+<td align="center">5.46 mg/dL</td>
+</tr>
+<tr>
+<td align="center"><b>60 MINUTES</b></td>
+<td align="center"><b>5.06 mg/dL</b></td>
+<td align="center">6.36 mg/dL</td>
+</tr>
+</table>
 
-<sub>Note: These are experimental results reported in the research manuscript. They are not independent clinical validation results or guarantees of real-world predictive performance.</sub>
+### Persistence baseline comparison
 
-## 🛠️ Technology Stack
+<table>
+<tr>
+<td align="center" width="50%">
+<h1>20.6%</h1>
+<b>LOWER MAE</b>
+<br/>
+<sub>30-minute horizon</sub>
+</td>
+<td align="center" width="50%">
+<h1>34.2%</h1>
+<b>LOWER MAE</b>
+<br/>
+<sub>60-minute horizon</sub>
+</td>
+</tr>
+</table>
 
-| Component | Technologies |
+<sub>These figures are experimental results reported in the accompanying research manuscript. They are not independent clinical validation results and do not guarantee real-world predictive performance.</sub>
+
+---
+
+## ◈ 06 — TECHNOLOGY UNIVERSE
+
+### The technologies powering the intelligence.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,tensorflow,sqlite,sklearn,html,css,js&theme=dark" />
+</p>
+
+| TECHNOLOGY | ROLE |
 |---|---|
-| Programming Language | Python |
-| Backend Framework | Flask |
-| Database | SQLite |
-| ORM | Flask-SQLAlchemy |
-| Deep Learning | TensorFlow, Keras |
-| Machine Learning | Scikit-learn |
-| Data Processing | Pandas, NumPy |
-| Frontend | HTML, CSS, JavaScript |
-| Model Architecture | GRU |
+| Python | Core programming language |
+| Flask | Application backend |
+| TensorFlow | Deep learning framework |
+| Keras | Neural network development |
+| SQLite | Database |
+| Flask-SQLAlchemy | Database ORM |
+| Scikit-learn | Machine learning utilities |
+| Pandas & NumPy | Data processing |
+| HTML, CSS & JavaScript | Frontend |
 
-## 📁 Repository Structure
+---
+
+## ◈ 07 — INSIDE THE RESEARCH LAB
+
+### A closer look at the repository.
 
 ```text
 DiabeticSense/
@@ -154,51 +266,79 @@ DiabeticSense/
 └── README.md
 ```
 
-<sub>Illustrative overview of the main project components. Some local data, databases, model weights, and development files may be excluded from version control.</sub>
+<sub>Illustrative overview of the main project components. Local datasets, database files, model weights and development files may be excluded from version control.</sub>
 
-## 🚀 Getting Started
+---
 
-### Prerequisites
+## ◈ 08 — LAUNCH THE EXPERIENCE
+
+### Get the project running.
+
+**Requirements**
 
 - Python
 - pip
 - Git
 
-### 1. Clone the Repository
+**01 — Clone**
 
 ```bash
 git clone https://github.com/kishoreb13/DiabeticSense.git
 ```
 
-### 2. Navigate to the Project Directory
+**02 — Enter the project**
 
 ```bash
 cd DiabeticSense
 ```
 
-### 3. Create a Virtual Environment
+**03 — Create a virtual environment**
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it on Windows:
+**04 — Activate on Windows**
 
 ```powershell
 .venv\Scripts\activate
 ```
 
-### 4. Install Dependencies
+**05 — Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the Application
+**06 — Start the application**
 
 Follow the project's existing environment configuration and application startup instructions.
 
-## 🔬 Research Scope and Limitations
+---
+
+## ◈ 09 — THE NEXT FRONTIER
+
+### Research today. Possibilities tomorrow.
+
+Potential future research and development directions:
+
+<table>
+<tr>
+<td width="50%">◈ Evaluation on larger and more diverse datasets</td>
+<td width="50%">◈ Improved multimodal feature integration</td>
+</tr>
+<tr>
+<td>◈ Further explainability investigations</td>
+<td>◈ Forecasting robustness across prediction horizons</td>
+</tr>
+<tr>
+<td colspan="2">◈ Exploration of personalized health-monitoring approaches</td>
+</tr>
+</table>
+
+---
+
+## ◈ 10 — RESEARCH RESPONSIBILITY
 
 DiabeticSense is an experimental academic framework.
 
@@ -207,34 +347,34 @@ DiabeticSense is an experimental academic framework.
 - Early-warning indicators are intended for monitoring and are not clinical thresholds.
 - Experimental results do not establish clinical effectiveness or medical suitability.
 
-## 📌 Future Scope
+**Important:** DiabeticSense is not a substitute for professional medical advice, diagnosis or treatment.
 
-Potential directions for further research and development include:
+---
 
-- Evaluation on larger and more diverse datasets.
-- Improved multimodal feature integration.
-- Further investigation of explainability methods.
-- Evaluation of forecasting robustness across different prediction horizons.
-- Exploration of personalized health-monitoring approaches.
+## ◈ 11 — THE CREATOR
 
-## 👨‍💻 Project Maintainer
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:090D1E,50:25205B,100:073B50&text=KISHORE%20B&fontSize=38&fontColor=FFFFFF&desc=PROJECT%20MAINTAINER%20%7C%20RESEARCH%20%26%20DEVELOPMENT&descSize=12&descColor=9BEAFF&descAlignY=75" width="100%"/>
+</p>
 
-**Kishore B**
-
-Dayananda Sagar Academy of Technology and Management
-
-📧 [kishorebq1@gmail.com](mailto:kishorebq1@gmail.com)
-
-## 📜 License
-
-This repository is distributed under a custom **Proprietary Research and Development License**.
-
-Please refer to the [`LICENSE`](LICENSE) file for the applicable terms and permissions.
+<p align="center">
+  <b>Dayananda Sagar Academy of Technology and Management</b>
+  <br/>
+  📧 <a href="mailto:kishorebq1@gmail.com">kishorebq1@gmail.com</a>
+</p>
 
 ---
 
 <p align="center">
-  <strong>DiabeticSense</strong>
-  <br>
-  <em>AI-driven insights for smarter health monitoring.</em>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=footer&color=0:063D51,45:25205B,100:050816&text=THE%20FUTURE%20IS%20PREDICTIVE.&fontSize=25&fontColor=FFFFFF&fontAlignY=55&desc=DiabeticSense%20%E2%80%94%20Intelligence%20for%20health%20awareness.&descSize=12&descColor=9BEAFF&descAlignY=72" width="100%"/>
+</p>
+
+<p align="center">
+  <b>BUILT WITH CURIOSITY. POWERED BY INTELLIGENCE.</b>
+  <br/>
+  <sub>DiabeticSense · AI-powered health research</sub>
+</p>
+
+<p align="center">
+  <i>Transforming health data into meaningful predictive insights.</i>
 </p>
