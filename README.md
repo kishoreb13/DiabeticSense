@@ -1,143 +1,92 @@
-# DIABETICSENSE
-### THE GLUCOSE ATLAS / VOL. 01
+# 🩺 DiabeticSense
+### THE MIND & METABOLIC WELLNESS PROJECT
 
 <p align="center">
-  <br/>
-  <sub>AN EXPERIMENT IN PREDICTIVE HEALTH INTELLIGENCE</sub>
-  <br/><br/>
-  <strong>
-    <samp>READING THE SIGNALS BEHIND GLUCOSE.</samp>
-  </strong>
-  <br/><br/>
-  <em>A multimodal, GRU-based framework for glucose forecasting and health-risk pattern monitoring.</em>
-  <br/><br/>
-  <code>RESEARCH SERIES · ARTIFICIAL INTELLIGENCE · DIGITAL HEALTH</code>
-  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=260&text=DiabeticSense&fontSize=64&fontColor=315B4B&fontAlignY=39&desc=WHERE%20METABOLIC%20HEALTH%20MEETS%20MENTAL%20WELLNESS&descSize=14&descColor=795B78&descAlignY=61&animation=fadeIn&color=0:FFF3E8,45:E2F2E9,75:EAE5F8,100:FFF0E8" width="100%" />
+</p>
+
+<p align="center">
+  <strong>A GRU-based multimodal framework for glucose forecasting, health-risk pattern monitoring and lifestyle-aware insights.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FLASK-365B50?style=flat-square&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TENSORFLOW-FF9B55?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KERAS-C75B72?style=flat-square&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLITE-647FA5?style=flat-square&logo=sqlite&logoColor=white"/>
+</p>
+
+<p align="center">
+  <em>Understanding the numbers. Exploring the patterns. Supporting better health awareness.</em>
 </p>
 
 ---
 
-<pre>
-  D S  /  0 0 1
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:78A991,50:B8A3D5,100:E8A98B" width="100%"/>
+</p>
 
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## 01 — A MORE CONNECTED VIEW OF HEALTH
 
-  RESEARCH NOTE
+### Diabetes is not just a number on a glucose monitor.
 
-  Can a sequence of health measurements
-  reveal what may happen next?
+Health is influenced by multiple interconnected dimensions. Glucose measurements, daily habits, emotional wellbeing and clinical indicators can all provide different pieces of information.
 
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**DiabeticSense** is an academic research and development project exploring how artificial intelligence can bring these dimensions together through predictive modelling and health-data analysis.
 
-  SUBJECT       Glucose forecasting
-  METHOD        Temporal learning
-  MODEL         Gated Recurrent Unit (GRU)
-  FRAMEWORK     Multimodal health information
-  APPLICATION   Predictive health monitoring
+At its core, the framework uses a **Gated Recurrent Unit (GRU)** neural network to learn temporal patterns from historical glucose measurements and forecast future glucose behaviour.
 
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-</pre>
+It also explores lifestyle-related information, health-risk patterns, explainable insights and what-if analysis.
 
-> **A reading is a moment. A pattern is a story.**
->
-> DiabeticSense explores the space between the two.
+> **A healthier understanding begins when we look beyond a single measurement.**
 
 ---
 
-# 01 / THE OBSERVATION
+## 02 — THE FOUR DIMENSIONS OF WELLNESS
 
-## The human body produces signals. Data helps us study them.
-
-Glucose measurements are not isolated numbers. They form sequences that can be studied over time.
-
-DiabeticSense is an academic research and development project exploring how machine learning can interpret historical glucose measurements alongside lifestyle and health-related information.
-
-Its central research direction is temporal: using a **Gated Recurrent Unit (GRU)** network to learn patterns from historical health records and forecast future glucose behaviour.
-
-The framework brings together predictive modelling, trend analysis, health-risk pattern monitoring, explainable insights and what-if exploration.
-
-### THE CENTRAL QUESTION
-
-*Can historical patterns, combined with contextual health information, help us better understand future glucose behaviour?*
-
-That question is the starting point of DiabeticSense.
-
----
-
-# 02 / THE RESEARCH EXHIBITS
-
-### Six areas of investigation
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=115&text=HEALTH%20IS%20CONNECTED&fontSize=27&fontColor=355E4D&desc=METABOLISM%20%C2%B7%20LIFESTYLE%20%C2%B7%20MIND%20%C2%B7%20CLINICAL%20DATA&descSize=12&descColor=796481&color=0:EFF7EE,50:F1ECFA,100:FFF0E5" width="100%"/>
+</p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<sub>EXHIBIT A / 01</sub>
+## 🩸
 
-## 01. Forecast
+### METABOLIC WELLNESS
 
-**Glucose prediction**
-
-GRU-based temporal modelling to forecast future glucose behaviour using historical measurements.
+Glucose measurements and historical patterns form the foundation of the forecasting research.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<sub>EXHIBIT B / 02</sub>
+## 🧠
 
-## 02. Observe
+### MENTAL WELLNESS
 
-**Risk-pattern monitoring**
-
-Analysis of glucose trends and persistent high-glucose patterns for health awareness.
+Stress and mood-related information provide additional context for exploring health patterns.
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top" align="center">
 
-<sub>EXHIBIT C / 03</sub>
+## 🌿
 
-## 03. Context
+### LIFESTYLE WELLNESS
 
-**Lifestyle intelligence**
-
-Exploration of food intake, physical activity, sleep, stress and mood-related information.
+Food intake, physical activity and sleep are considered as lifestyle-related information.
 
 </td>
-<td valign="top">
+<td width="50%" valign="top" align="center">
 
-<sub>EXHIBIT D / 04</sub>
+## 🧬
 
-## 04. Interpret
+### CLINICAL WELLNESS
 
-**Explainable AI**
-
-Exploring relationships between input features and model outputs to make predictions easier to understand.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<sub>EXHIBIT E / 05</sub>
-
-## 05. Experiment
-
-**What-if analysis**
-
-Investigating how different input scenarios may influence predicted outcomes.
-
-</td>
-<td valign="top">
-
-<sub>EXHIBIT F / 06</sub>
-
-## 06. Discover
-
-**Interactive dashboard**
-
-Presenting health information, glucose trends and analytical insights in one interface.
+Available clinical indicators such as BMI, blood pressure and HbA1c contribute additional health context.
 
 </td>
 </tr>
@@ -145,136 +94,99 @@ Presenting health information, glucose trends and analytical insights in one int
 
 ---
 
-# 03 / THE SIGNAL COLLECTION
+## 03 — THE EXPERIENCE
 
-## Health is multidimensional.
+### Six ways to explore health intelligence.
 
-DiabeticSense explores four broad categories of health-related information.
-
-| SIGNAL FAMILY | VARIABLES UNDER CONSIDERATION |
+| AREA | CAPABILITY |
 |---|---|
-| **01 — Metabolic** | Historical glucose measurements and trends |
-| **02 — Behavioural** | Food intake, physical activity and sleep |
-| **03 — Psychological** | Stress and mood-related information |
-| **04 — Clinical** | BMI, blood pressure, HbA1c and other available health measurements |
-
-<sub>These represent the data dimensions considered by the framework, not a claim that every variable is available in every model input.</sub>
+| 📈 **Glucose Forecasting** | GRU-based temporal modelling to forecast future glucose behaviour. |
+| 🧠 **Health Risk Monitoring** | Analysis of glucose trends and persistent high-glucose patterns. |
+| 🌿 **Lifestyle Analysis** | Consideration of nutrition, physical activity, sleep, stress and mood. |
+| 🔍 **Explainable AI** | Exploration of relationships between input features and model outputs. |
+| 🧪 **What-if Analysis** | Investigation of potential changes in predicted outcomes under different input scenarios. |
+| 📊 **Interactive Dashboard** | Presentation of health information, trends and analytical insights. |
 
 ---
 
-# 04 / THE MODEL NOTEBOOK
+## 04 — THE INTELLIGENCE ENGINE
 
-## Inside the GRU.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=150&text=GRU&fontSize=65&fontColor=365B4A&desc=GATED%20RECURRENT%20UNIT%20%C2%B7%20TEMPORAL%20LEARNING&descSize=13&descColor=806A8C&color=0:EDF7EC,50:E9EAF8,100:FFF0E6" width="100%"/>
+</p>
 
-<sub>MODEL PROFILE / TEMPORAL LEARNING</sub>
+The forecasting component uses a **Gated Recurrent Unit (GRU)** neural network.
 
-# GRU
-### GATED RECURRENT UNIT
+GRU is a recurrent neural network architecture designed to learn temporal dependencies in sequential data.
 
-The core forecasting component uses a Gated Recurrent Unit neural network.
+In DiabeticSense:
 
-GRU is a recurrent neural network architecture designed to learn dependencies across sequential data. Its gating mechanism helps the model retain and update relevant information as it processes a sequence.
-
-Within DiabeticSense, historical health records are transformed into sequences and used to learn relationships between previous measurements and future glucose behaviour.
-
-### MODEL CHARACTERISTICS
-
-| PROPERTY | DESCRIPTION |
-|---|---|
-| Architecture | Recurrent Neural Network |
-| Model | Gated Recurrent Unit |
-| Learning domain | Sequential / temporal data |
-| Main task | Glucose forecasting |
-| Input context | Historical health information |
-| Output | Future glucose estimates |
+- Historical health records are transformed into sequences.
+- Input data undergoes preprocessing and normalization.
+- The GRU model learns temporal patterns.
+- The trained model generates future glucose estimates.
+- Forecasts are used for further trend and risk-pattern analysis.
 
 The repository also includes a pre-trained model artifact and associated supporting files where available.
 
 ---
 
-# 05 / THE RESULTS ARCHIVE
+## 05 — RESEARCH SNAPSHOT
 
-## Two horizons. Four measurements. One research comparison.
+### Experimental glucose forecasting performance
 
-<sub>EXPERIMENTAL RESULTS / REPORTED IN ACCOMPANYING RESEARCH MANUSCRIPT</sub>
+The accompanying research manuscript reports the following results:
 
 <table>
 <tr>
-<td colspan="2" align="center">
-<h2>30 MINUTES</h2>
-<sub>FORECAST HORIZON</sub>
-</td>
-<td colspan="2" align="center">
-<h2>60 MINUTES</h2>
-<sub>FORECAST HORIZON</sub>
-</td>
+<th>FORECAST HORIZON</th>
+<th>MAE</th>
+<th>RMSE</th>
 </tr>
 <tr>
-<td align="center">
-<h2>4.33</h2>
-<sub>MAE · mg/dL</sub>
-</td>
-<td align="center">
-<h2>5.46</h2>
-<sub>RMSE · mg/dL</sub>
-</td>
-<td align="center">
-<h2>5.06</h2>
-<sub>MAE · mg/dL</sub>
-</td>
-<td align="center">
-<h2>6.36</h2>
-<sub>RMSE · mg/dL</sub>
-</td>
+<td>30 minutes</td>
+<td><strong>4.33 mg/dL</strong></td>
+<td>5.46 mg/dL</td>
+</tr>
+<tr>
+<td>60 minutes</td>
+<td><strong>5.06 mg/dL</strong></td>
+<td>6.36 mg/dL</td>
 </tr>
 </table>
 
-### Comparison against persistence baseline
+### Comparison with persistence baseline
 
-| FORECAST HORIZON | REPORTED MAE IMPROVEMENT |
-|---|---:|
-| 30 minutes | **20.6% lower MAE** |
-| 60 minutes | **34.2% lower MAE** |
+<p align="center">
+  <img src="https://img.shields.io/badge/30_MINUTES-20.6%25_LOWER_MAE-6B9B79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/60_MINUTES-34.2%25_LOWER_MAE-9882B6?style=for-the-badge"/>
+</p>
 
-**Reading the results**
-
-The accompanying research manuscript reports lower MAE values than the persistence baseline at both evaluated forecast horizons.
-
-These are experimental research results, not independent clinical validation, and they do not guarantee real-world predictive performance.
+These are experimental results reported in the research manuscript. They are not independent clinical validation results or guarantees of real-world predictive performance.
 
 ---
 
-# 06 / THE DIGITAL LABORATORY
+## 06 — THE TECHNOLOGY FOUNDATION
 
-## The engineering behind the research.
-
-<sub>TECHNOLOGY INVENTORY / IMPLEMENTATION STACK</sub>
-
-| DOMAIN | TECHNOLOGY |
+| COMPONENT | TECHNOLOGY |
 |---|---|
-| Core language | Python |
-| Web application | Flask |
-| Neural network framework | TensorFlow |
-| Model development | Keras |
+| Programming | Python |
+| Backend | Flask |
 | Database | SQLite |
 | ORM | Flask-SQLAlchemy |
-| Machine learning | Scikit-learn |
-| Data manipulation | Pandas |
-| Numerical computation | NumPy |
-| Interface | HTML · CSS · JavaScript |
-| Model architecture | GRU |
-
-### THE TOOLKIT
+| Deep Learning | TensorFlow, Keras |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Frontend | HTML, CSS, JavaScript |
+| Model Architecture | GRU |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,tensorflow,sqlite,sklearn,html,css,js&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,flask,tensorflow,sqlite,sklearn,html,css,js&theme=light"/>
 </p>
 
 ---
 
-# 07 / THE REPOSITORY SPECIMEN
-
-<sub>PROJECT DIRECTORY / COMPONENT INDEX</sub>
+## 07 — INSIDE THE PROJECT
 
 ```text
 DiabeticSense/
@@ -301,33 +213,29 @@ DiabeticSense/
 └── README.md
 ```
 
-<sub>Repository structure based on the supplied project overview. Some local datasets, databases, model weights and development files may be excluded from version control.</sub>
+<sub>Illustrative overview of the main project components. Some local datasets, databases, model weights and development files may be excluded from version control.</sub>
 
 ---
 
-# 08 / REPRODUCING THE EXPERIMENT
+## 08 — GET STARTED
 
-## Enter the environment.
+### Set up your research environment.
 
-<sub>LOCAL DEVELOPMENT / SETUP NOTES</sub>
+**Prerequisites:** Python, pip and Git.
 
-**Requirements**
-
-Python · pip · Git
-
-**01 — Retrieve the source**
+**01 — Clone the repository**
 
 ```bash
 git clone https://github.com/kishoreb13/DiabeticSense.git
 ```
 
-**02 — Open the project**
+**02 — Navigate to the project**
 
 ```bash
 cd DiabeticSense
 ```
 
-**03 — Create an isolated environment**
+**03 — Create a virtual environment**
 
 ```bash
 python -m venv .venv
@@ -339,86 +247,69 @@ python -m venv .venv
 .venv\Scripts\activate
 ```
 
-**05 — Install the dependencies**
+**05 — Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**06 — Start the application**
+**06 — Run the application**
 
 Follow the project's existing environment configuration and application startup instructions.
 
 ---
 
-# 09 / THE RESEARCH FRONTIER
+## 09 — THE FUTURE OF THE RESEARCH
 
-## Questions still worth exploring.
+### Beyond forecasting.
 
-The current framework provides a foundation for further investigation. Potential research directions include:
+Potential future research and development directions:
 
-- **Dataset diversity:** Evaluation using larger and more diverse datasets.
-- **Multimodal learning:** Improved integration of different health-related features.
-- **Interpretability:** Further investigation of explainability methods.
-- **Forecast robustness:** Evaluation across different prediction horizons.
-- **Personalization:** Exploration of individualized health-monitoring approaches.
-
-<pre>
-  OPEN RESEARCH QUESTIONS
-
-  ┌────────────────────────────────────────────┐
-  │  How stable are predictions across users?  │
-  │  How do contextual features contribute?    │
-  │  How can uncertainty be communicated?      │
-  │  How well does the model generalize?       │
-  └────────────────────────────────────────────┘
-</pre>
+- Evaluation on larger and more diverse datasets.
+- Improved multimodal feature integration.
+- Further investigation of explainability methods.
+- Evaluation of forecasting robustness across different prediction horizons.
+- Exploration of personalized health-monitoring approaches.
+- Further study of the relationship between lifestyle, stress, mood and glucose patterns.
 
 ---
 
-# 10 / RESEARCH BOUNDARIES
+## 10 — RESPONSIBLE RESEARCH
 
 DiabeticSense is an experimental academic framework.
 
 - Forecasting performance depends on the quality and availability of input data.
-- Model explanations indicate learned associations, not causation.
+- Model explanations indicate learned associations and do not establish causation.
 - Early-warning indicators are intended for monitoring and are not clinical thresholds.
 - Experimental results do not establish clinical effectiveness or medical suitability.
 
-**This project is not a medical device and should not be used as a substitute for professional medical advice, diagnosis or treatment.**
+**DiabeticSense is not a substitute for professional medical advice, diagnosis or treatment.**
 
 ---
 
-# 11 / THE AUTHOR'S NOTE
-
-<sub>PROJECT MAINTAINER / RESEARCH & DEVELOPMENT</sub>
-
-## KISHORE B
-
-**Dayananda Sagar Academy of Technology and Management**
-
-[✉ Contact the maintainer](mailto:kishorebq1@gmail.com)
-
----
-
-<pre>
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-       D I A B E T I C S E N S E
-
-       THE GLUCOSE ATLAS · VOL. 01
-
-       DATA IS THE SIGNAL.
-       INTELLIGENCE IS THE INTERPRETATION.
-
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-</pre>
+## 11 — THE CREATOR
 
 <p align="center">
-  <sub>AN ACADEMIC EXPLORATION OF AI-POWERED HEALTH INTELLIGENCE.</sub>
-  <br/>
-  <strong>END OF RESEARCH NOTE / DS-001</strong>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=130&text=KISHORE%20B&fontSize=38&fontColor=365B4D&desc=PROJECT%20MAINTAINER%20%C2%B7%20RESEARCH%20%26%20DEVELOPMENT&descSize=12&descColor=806A8C&color=0:EFF7EE,50:F0EBFA,100:FFF0E5" width="100%"/>
 </p>
+
+<p align="center">
+  <strong>Dayananda Sagar Academy of Technology and Management</strong>
+  <br/>
+  📧 <a href="mailto:kishorebq1@gmail.com">kishorebq1@gmail.com</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:FFF0E5,50:E9EAF8,100:DFEFE4&text=HEALTH%20IS%20MORE%20THAN%20A%20NUMBER.&fontSize=20&fontColor=365B4D&fontAlignY=55&desc=DiabeticSense%20%C2%B7%20Where%20metabolic%20health%20meets%20mental%20wellness.&descSize=11&descColor=796481&descAlignY=73" width="100%"/>
+</p>
+
+<p align="center">
+  <strong>UNDERSTANDING GLUCOSE. EXPLORING WELLNESS. ADVANCING HEALTH INTELLIGENCE.</strong>
+</p>
+
+---
 
 **LICENSE**
 
