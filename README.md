@@ -1,6 +1,12 @@
 # 🩺 DiabeticSense
 ### THE MIND & METABOLIC WELLNESS PROJECT
 
+🌐 **Live Demo:** [Open DiabeticSense](https://diabeticsense.onrender.com)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/kishoreb13/DiabeticSense)
+
+---
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=260&text=DiabeticSense&fontSize=64&fontColor=315B4B&fontAlignY=39&desc=WHERE%20METABOLIC%20HEALTH%20MEETS%20MENTAL%20WELLNESS&descSize=14&descColor=795B78&descAlignY=61&animation=fadeIn&color=0:FFF3E8,45:E2F2E9,75:EAE5F8,100:FFF0E8" width="100%" />
 </p>
